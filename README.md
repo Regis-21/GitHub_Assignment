@@ -23,3 +23,7 @@ I learned how to:
 This is my first GitHub practical assignment.
 
 I am learning Git and GitHub using Windows 11.
+
+## Final Update
+This project was successfully uploaded to GitHub.
+The repository is maintained using Git version control.
